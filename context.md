@@ -25,3 +25,13 @@
 - Maintain backwards compatibility with existing project listings while adding new developments cohesively.
 - No dead or hallucinated links.
 
+## Current state (2026-12-04)
+
+Last synced 2026-12-04 from a live GraphQL snapshot. Featured set is 83 public repositories out of 121; totals and effort buckets in the README are measured, not carried forward.
+
+Standing rules confirmed this pass:
+- Public repositories only. 21 private repos exist on the account, including December work; none of their names, URLs or counts belong in this file.
+- `pushedAt` is Updated, never `updatedAt` — the 2026-11-05 account-wide rename moved `updatedAt` on nearly every repo without any code changing.
+- Repository names carry category suffixes (`-paper`, `-web-app`, `-windows-software`, `-android-app-TV`, `-windows-script`) because the research journal routes repos into its wings by suffix. Link to the current name; old URLs only work via GitHub's redirect.
+- Two names now collide in reality: `traillink` is the trekking platform, `traillink-android-app` is the Galaxy S7 hotspot appliance. The README distinguishes them as **TrailLink** and **TrailLink Hotspot**.
+- A repo with nothing written in it does not get featured, even when it is new and public.

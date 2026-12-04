@@ -3,6 +3,30 @@
 All notable changes to the `smile-plzz` GitHub Profile README will be documented in this file.
 
 ## [Unreleased]
+
+## [2026-12-04] - December sync: TrailLink platform added, self-publishing projects caught up
+
+### Added
+- **Recent Builds:** `TrailLink` (platform) — the bilingual offline-first trekking PWA for Bandarban (`traillink`, 5 commits, created 2026-11-27), with its live Vercel demo.
+
+### Changed
+- **Git Context & Effort Snapshot** re-measured from live GraphQL: `121 public repositories` (`83 featured`), `2,911 total default-branch commits` (`2,271 featured`), `25 published releases` (`22 featured`), featured span to `2026-12-02`, `TypeScript (52)` / `HTML (22)` / `Ruby (1)` stack counts, and the `11–49` bucket to 25 repos.
+- **50+ bucket:** NowShowing TV `122` → `123`; Luma simplified from `75 on main / 83 on v0.7.0` to `103` now that v0.7.0 is merged to `main`.
+- **Research Journal:** `5` → `37` commits, updated `2026-12-02`; description now mentions the Projects wing, the daily auto-sync and the enforced CSP.
+- **hermes-journal:** `11` → `20` commits, updated `2026-12-02`; description now covers the scheduled daily publishing and the Learning Hub (live since December).
+- **Luma & Photo Library:** `103` commits, `7` releases, updated `2026-11-30`.
+- **NowShowing TV:** `123` commits, updated `2026-11-30`.
+- **TrailLink (Kotlin appliance)** renamed to **TrailLink Hotspot** in both tables, so it is not mistaken for the trekking platform that now shares the name.
+- **Intro:** PMIT student → PMIT graduate; the master's is completed with a result recorded.
+- **Agent update prompt:** sync cutoff moved to 2026-12-04.
+
+### Verification
+- Live GraphQL snapshot of all public repositories (`privacy: PUBLIC`, `pushedAt` as Updated).
+- 83 unique repo links, all resolving to public repositories; **0 private repository leaks** checked against the 21 private repos on the account.
+- All 6 `/releases` links point at repos with `releases.totalCount > 0`.
+- Live URLs checked with `curl -4`: `traillink.vercel.app` 200, `research-journal-kappa.vercel.app` 200, `hermes-journal-gamma.vercel.app` 200. Note `hermes-journal.vercel.app` (the URL in that project's own README) 307-redirects to an auth login, so the public demo link stays on the `-gamma` deployment.
+- `DibboNasser` (public, 7 commits, pushed 2026-11-12) was **not** added: its README is a single heading and there is nothing to describe honestly yet.
+
 ### Added
 - **Agent Maintenance Prompt (`README.md`)**: Added a hidden HTML comment block at the bottom of `README.md` with sync checkpoint (`2026-11-12`), live GraphQL/REST fetch instructions, privacy/tone rules, `Git Context` formatting rules, and verification steps for future updates.
 - **Git Context & Effort Snapshot**: Added a portfolio-wide snapshot section (`119` public repos, `82` featured, `2,820` public default-branch commits / `2,195` across featured repos, `24` published releases, primary stack breakdown, and commit-effort distribution buckets).

@@ -67,3 +67,21 @@
   - Updated `context.md`, `CHANGELOG.md`, and `dev-log.md`.
 - **Verification**:
   - Verified HTML comment syntax (no internal `--` sequences), re-ran `verify_git_context.py` (`10` tables, `78` data rows, `82` unique public repos, `6` release links, `0` private leaks).
+
+## 2026-12-04 15:30:00 +06:00 - December Sync: TrailLink Platform, Self-Publishing Projects, Re-measured Snapshot
+- **Task**: Review the account's work since the `2026-11-12` checkpoint and update the profile README with recent public work and current context, keeping the existing voice.
+- **Data source**: Live `gh api graphql` over all owner repositories with `privacy: PUBLIC`, 50 per page, collecting `createdAt`, `pushedAt`, `primaryLanguage`, `releases.totalCount` and `defaultBranchRef.target.history.totalCount`. No cached JSON used.
+- **Changes**:
+  - Added `TrailLink` (platform) to Recent Builds and renamed the Kotlin appliance rows to `TrailLink Hotspot` to resolve the name collision.
+  - Refreshed the snapshot block (121 public / 83 featured, 2,911 / 2,271 commits, 25 / 22 releases, span to 2026-12-02, stack counts, effort buckets).
+  - Refreshed `Research Journal`, `hermes-journal`, `Luma & Photo Library` and `NowShowing TV` Git Context cells and descriptions.
+  - Updated the intro line from PMIT student to PMIT graduate.
+  - Moved the agent update prompt's sync cutoff to 2026-12-04.
+- **Verification**:
+  - 83 unique public repo links, 0 links to non-public repos, 0 private repo leaks (checked against 21 private repos).
+  - 6 `/releases` links, every target with `releases.totalCount > 0`.
+  - `curl -4`: traillink.vercel.app 200, research-journal-kappa.vercel.app 200, hermes-journal-gamma.vercel.app 200; hermes-journal.vercel.app 307 to an auth login, so the gamma deployment stays as the public demo link.
+- **Deliberately not done**:
+  - `DibboNasser` not featured — public and recently pushed, but its README is one heading, so there is no honest description to write.
+  - No private repository (including December work) added to any table.
+  - The "professionally employed" line left as-is; it reads as a joke about agents rather than a claim about a specific employer, and the employment timeline change belongs to the owner to word.
