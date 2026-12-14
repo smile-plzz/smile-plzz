@@ -1,5 +1,11 @@
 # Development Log
 
+## 2026-12-14 +06:00 - December sync
+- **Data**: live GraphQL over all owned repositories, filtered to PUBLIC (124). No private repository named.
+- **Added**: three December research repos to Recent Builds and Academic Research.
+- **Updated**: every table row's Git Context cell re-derived from live data (5 rows moved); header snapshot recomputed.
+- **Verification**: table column parity checked across all tables (0 mismatches); new repo URLs confirmed public via API; private-leak check passed.
+
 ## 2026-11-04 23:35:00 +06:00 - Profile README Update & Repository Audit
 - **Task**: Keep the profile README intact while incorporating updates from all 114 repositories and recent developments.
 - **Audit Findings**:

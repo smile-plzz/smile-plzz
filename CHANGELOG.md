@@ -4,6 +4,16 @@ All notable changes to the `smile-plzz` GitHub Profile README will be documented
 
 ## [Unreleased]
 
+## [2026-12-14] - December research repos added, snapshot re-measured
+
+### Added
+- **Recent Builds** and **Academic Research:** `Politics of Remembering 1971` (60 commits, 2026-12-11), `Behind the High` (6 commits, 2026-12-07 → 12-12) and `Bangladesh Mountain Geopolitics` (6 commits, 2026-12-07 → 12-11).
+
+### Changed
+- **Git Context & Effort Snapshot** re-measured from live GraphQL: `124 public repositories` (`86 featured`), `3,030 total default-branch commits` (`2,389 featured`), `26 published releases` (`23 featured`), featured span to `2026-12-14`, `HTML (24)`; buckets `52 / 25 / 9`. Politics of Remembering 1971 (`60`) joins the 50+ bucket; featured count now includes the TCRA V1–V3 repos linked inside the bundled TCRA row.
+- **NowShowing TV:** `123` → `158` commits, 6 releases, updated `2026-12-14`.
+- **Research Journal:** `37` → `43` commits, updated `2026-12-13`. **hermes-journal:** `20` → `25`, updated `2026-12-13`. **Westeros Chronicles:** `9` → `10`, updated `2026-11-12`.
+
 ## [2026-12-04] - December sync: TrailLink platform added, self-publishing projects caught up
 
 ### Added
