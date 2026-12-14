@@ -4,6 +4,14 @@ All notable changes to the `smile-plzz` GitHub Profile README will be documented
 
 ## [Unreleased]
 
+## [2026-12-14b] - Same-day refresh after release and maintenance work
+
+### Changed
+- **Luma:** `8` releases — `v0.7.0` now ships a verified Windows zip; row notes the downloadable build.
+- **NowShowing TV:** `5` releases (empty `1.6` page removed; `v1.6.0-rc.5` is latest).
+- **hermes-journal:** `27` commits; **AutoPowerOff:** `6`; **TrailLink Hotspot:** `10` — all updated `2026-12-14`.
+- Snapshot: `3,037` total commits (`2,394` featured).
+
 ## [2026-12-14] - December research repos added, snapshot re-measured
 
 ### Added

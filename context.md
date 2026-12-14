@@ -27,4 +27,4 @@
 
 ## Current state (2026-12-14)
 
-Last synced 2026-12-14 from a live GraphQL snapshot. Featured set is 86 public repositories out of 124 (counting every repo linked in a table row, including the TCRA V1–V3 repos inside the bundled TCRA row). Totals and effort buckets are measured, not carried forward. New since 12-04: Politics of Remembering 1971, Behind the High, Bangladesh Mountain Geopolitics.
+Last synced 2026-12-14 (second pass, after release fixes) from a live GraphQL snapshot. Featured set is 86 public repositories out of 124 (counting every repo linked in a table row, including the TCRA V1–V3 repos inside the bundled TCRA row). Totals and effort buckets are measured, not carried forward. New since 12-04: Politics of Remembering 1971, Behind the High, Bangladesh Mountain Geopolitics.
