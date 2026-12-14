@@ -4,6 +4,11 @@ All notable changes to the `smile-plzz` GitHub Profile README will be documented
 
 ## [Unreleased]
 
+## [2026-12-15] - Research repos renamed
+
+### Changed
+- **Politics of Remembering 1971**, **Behind the High** and **Bangladesh Mountain Geopolitics** links now point to the renamed repositories (`politics-of-remembering-1971-paper`, `behind-the-high-paper`, `bangladesh-mountain-geopolitics-paper`), matching the `-paper` convention the research journal ingests. The old URLs redirect.
+
 ## [2026-12-14b] - Same-day refresh after release and maintenance work
 
 ### Changed
