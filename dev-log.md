@@ -1,5 +1,10 @@
 # Development Log
 
+## 2026-12-25 +06:00 - Late December sync
+- **Data**: live GraphQL over all owned repositories, filtered to PUBLIC (126).
+- **Added**: Airwave and Bangla Archive Map. Refreshed every row whose repository moved since 2026-12-14.
+- **Verification**: commits, dates and release counts match the live snapshot for every single-repo row; table column parity, private-leak and `/releases` checks passed; all demo links return 200 (seven Vercel links time out over the local route and were checked through Vercel's `76.76.21.21` address).
+
 ## 2026-12-14 (later) +06:00 - Post-maintenance refresh
 - Re-ran the live GraphQL refresh after the day's release and repo fixes: 7 rows moved, header re-measured, private-leak and table-parity checks passed.
 

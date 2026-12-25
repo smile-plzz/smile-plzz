@@ -4,6 +4,17 @@ All notable changes to the `smile-plzz` GitHub Profile README will be documented
 
 ## [Unreleased]
 
+## [2026-12-25] - Airwave and Bangla Archive Map added, snapshot re-measured
+
+### Added
+- **Airwave** (`Airwave-android-app-TV`, v1.0.0) in Recent Builds and Android & Appliance Hardware.
+- **Bangla Archive Map** (`bangla-archive-map-web-app`, v1.0.0) in Recent Builds and Academic Research.
+- Releases link for **AutoPowerOff** (v1.2.0).
+
+### Changed
+- **Git Context & Effort Snapshot:** `126 public repositories` (`88 featured`), `3,208` total commits (`2,563` featured), `33` releases (`30` featured), buckets `52 / 25 / 11`. Research Journal and iBackup join the 50+ bucket.
+- Descriptions brought up to date: iBackup `v0.4.0`, Luma `v0.9.0`, AutoPowerOff `v1.2.0`, Trek Route Visualizer export studio, NowShowing TV work on `main`, Bangladesh Mountain Geopolitics Milestone 2, techpath-finder (eleven questions), hermes-journal (an entry most days, not every day).
+
 ## [2026-12-15] - Research repos renamed
 
 ### Changed
